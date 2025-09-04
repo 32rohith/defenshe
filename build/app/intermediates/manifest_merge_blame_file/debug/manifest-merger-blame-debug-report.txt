@@ -1,0 +1,554 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.sih_1"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="33" />
+10    <!--
+11         The INTERNET permission is required for development. Specifically,
+12         the Flutter tool needs it to communicate with the running application
+13         to allow setting breakpoints, to provide hot reload, etc.
+14    -->
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:6:5-66
+15-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:6:22-64
+16    <uses-permission android:name="android.permission.CALL_PHONE" />
+16-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:7:5-68
+16-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:7:22-66
+17    <uses-permission android:name="android.permission.READ_CONTACTS" />
+17-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:8:5-71
+17-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:8:22-69
+18    <uses-permission android:name="android.permission.WRITE_CONTACTS" />
+18-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:9:5-72
+18-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:9:22-70
+19    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+19-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:10:5-78
+19-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:10:22-76
+20    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+20-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:11:5-80
+20-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:11:22-78
+21    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+21-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:12:5-84
+21-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:12:22-82
+22    <uses-permission android:name="android.permission.SEND_SMS" />
+22-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:13:5-66
+22-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:13:22-64
+23    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+23-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:14:5-79
+23-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:14:22-77
+24    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+24-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:15:5-80
+24-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:15:22-78
+25    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+25-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:16:5-70
+25-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:16:22-68
+26    <uses-permission android:name="android.permission.CAMERA" />
+26-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:17:5-64
+26-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:17:22-62
+27    <uses-permission android:name="android.permission.FLASHLIGHT" />
+27-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:18:5-68
+27-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:18:22-66
+28
+29    <!--
+30     Required to query activities that can process text, see:
+31         https://developer.android.com/training/package-visibility and
+32         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+33
+34         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin.
+35    -->
+36    <queries>
+36-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:65:5-70:15
+37        <intent>
+37-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:66:9-69:18
+38            <action android:name="android.intent.action.PROCESS_TEXT" />
+38-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:67:13-72
+38-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:67:21-70
+39
+40            <data android:mimeType="text/plain" />
+40-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:68:13-50
+40-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:68:19-48
+41        </intent>
+42        <!-- Needs to be explicitly declared on Android R+ -->
+43        <package android:name="com.google.android.apps.maps" />
+43-->[com.google.android.gms:play-services-maps:18.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/7ae974ee520fde6ce44972bb1769239b/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:9-64
+43-->[com.google.android.gms:play-services-maps:18.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/7ae974ee520fde6ce44972bb1769239b/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:18-61
+44    </queries>
+45
+46    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+46-->[:connectivity_plus] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/connectivity_plus/intermediates/merged_manifest/debug/AndroidManifest.xml:7:5-79
+46-->[:connectivity_plus] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/connectivity_plus/intermediates/merged_manifest/debug/AndroidManifest.xml:7:22-76
+47
+48    <uses-feature
+48-->[:flutter_phone_direct_caller] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/flutter_phone_direct_caller/intermediates/merged_manifest/debug/AndroidManifest.xml:9:5-11:36
+49        android:name="android.hardware.telephony"
+49-->[:flutter_phone_direct_caller] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/flutter_phone_direct_caller/intermediates/merged_manifest/debug/AndroidManifest.xml:10:9-50
+50        android:required="false" />
+50-->[:flutter_phone_direct_caller] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/flutter_phone_direct_caller/intermediates/merged_manifest/debug/AndroidManifest.xml:11:9-33
+51
+52    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+52-->[com.google.android.recaptcha:recaptcha:18.5.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/1a2112ec80d26eae1ac0e678cbea1d5e/transformed/jetified-recaptcha-18.5.1/AndroidManifest.xml:9:5-98
+52-->[com.google.android.recaptcha:recaptcha:18.5.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/1a2112ec80d26eae1ac0e678cbea1d5e/transformed/jetified-recaptcha-18.5.1/AndroidManifest.xml:9:22-95
+53
+54    <uses-feature
+54-->[com.google.android.gms:play-services-maps:18.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/7ae974ee520fde6ce44972bb1769239b/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:26:5-28:35
+55        android:glEsVersion="0x00020000"
+55-->[com.google.android.gms:play-services-maps:18.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/7ae974ee520fde6ce44972bb1769239b/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:27:9-41
+56        android:required="true" />
+56-->[com.google.android.gms:play-services-maps:18.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/7ae974ee520fde6ce44972bb1769239b/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:28:9-32
+57
+58    <permission
+58-->[androidx.core:core:1.13.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/b18393cf859bd5b70df604fb0b76f6dd/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+59        android:name="com.example.sih_1.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+59-->[androidx.core:core:1.13.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/b18393cf859bd5b70df604fb0b76f6dd/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+60        android:protectionLevel="signature" />
+60-->[androidx.core:core:1.13.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/b18393cf859bd5b70df604fb0b76f6dd/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+61
+62    <uses-permission android:name="com.example.sih_1.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+62-->[androidx.core:core:1.13.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/b18393cf859bd5b70df604fb0b76f6dd/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+62-->[androidx.core:core:1.13.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/b18393cf859bd5b70df604fb0b76f6dd/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+63
+64    <application
+64-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:20:5-58:19
+65        android:name="com.example.sih_1.MyApplication"
+65-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:22:9-38
+66        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+66-->[androidx.core:core:1.13.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/b18393cf859bd5b70df604fb0b76f6dd/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+67        android:debuggable="true"
+68        android:extractNativeLibs="false"
+69        android:icon="@mipmap/ic_launcher"
+69-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:23:9-43
+70        android:label="sih_1" >
+70-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:21:9-30
+71        <activity
+71-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:26:9-47:20
+72            android:name="com.example.sih_1.MainActivity"
+72-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:27:13-41
+73            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+73-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:32:13-163
+74            android:exported="true"
+74-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:28:13-36
+75            android:hardwareAccelerated="true"
+75-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:33:13-47
+76            android:launchMode="singleTop"
+76-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:29:13-43
+77            android:taskAffinity=""
+77-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:30:13-36
+78            android:theme="@style/LaunchTheme"
+78-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:31:13-47
+79            android:windowSoftInputMode="adjustResize" >
+79-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:34:13-55
+80
+81            <!--
+82                 Specifies an Android theme to apply to this Activity as soon as
+83                 the Android process has started. This theme is visible to the user
+84                 while the Flutter UI initializes. After that, this theme continues
+85                 to determine the Window background behind the Flutter UI.
+86            -->
+87            <meta-data
+87-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:39:13-42:17
+88                android:name="io.flutter.embedding.android.NormalTheme"
+88-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:40:15-70
+89                android:resource="@style/NormalTheme" />
+89-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:41:15-52
+90
+91            <intent-filter>
+91-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:43:13-46:29
+92                <action android:name="android.intent.action.MAIN" />
+92-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:44:17-68
+92-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:44:25-66
+93
+94                <category android:name="android.intent.category.LAUNCHER" />
+94-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:45:17-76
+94-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:45:27-74
+95            </intent-filter>
+96        </activity>
+97        <!--
+98             Don't delete the meta-data below.
+99             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+100        -->
+101        <meta-data
+101-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:50:9-52:33
+102            android:name="flutterEmbedding"
+102-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:51:13-44
+103            android:value="2" />
+103-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:52:13-30
+104
+105        <!-- Google Maps API Key -->
+106        <meta-data
+106-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:55:9-57:71
+107            android:name="com.google.android.geo.API_KEY"
+107-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:56:13-58
+108            android:value="AIzaSyCGdUinxQQY5QviSTmZwOGXh2-uomrLTwk" />
+108-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:57:13-68
+109
+110        <service
+110-->[:cloud_firestore] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/cloud_firestore/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-12:19
+111            android:name="com.google.firebase.components.ComponentDiscoveryService"
+111-->[:cloud_firestore] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/cloud_firestore/intermediates/merged_manifest/debug/AndroidManifest.xml:8:18-89
+112            android:directBootAware="true"
+112-->[com.google.firebase:firebase-common:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/777560dd36a194ac57bb75fe24e56902/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+113            android:exported="false" >
+113-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:68:13-37
+114            <meta-data
+114-->[:cloud_firestore] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/cloud_firestore/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-11:85
+115                android:name="com.google.firebase.components:io.flutter.plugins.firebase.firestore.FlutterFirebaseFirestoreRegistrar"
+115-->[:cloud_firestore] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/cloud_firestore/intermediates/merged_manifest/debug/AndroidManifest.xml:10:17-134
+116                android:value="com.google.firebase.components.ComponentRegistrar" />
+116-->[:cloud_firestore] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/cloud_firestore/intermediates/merged_manifest/debug/AndroidManifest.xml:11:17-82
+117            <meta-data
+117-->[:firebase_auth] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/firebase_auth/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-11:85
+118                android:name="com.google.firebase.components:io.flutter.plugins.firebase.auth.FlutterFirebaseAuthRegistrar"
+118-->[:firebase_auth] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/firebase_auth/intermediates/merged_manifest/debug/AndroidManifest.xml:10:17-124
+119                android:value="com.google.firebase.components.ComponentRegistrar" />
+119-->[:firebase_auth] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/firebase_auth/intermediates/merged_manifest/debug/AndroidManifest.xml:11:17-82
+120            <meta-data
+120-->[:firebase_core] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/firebase_core/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-11:85
+121                android:name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar"
+121-->[:firebase_core] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/firebase_core/intermediates/merged_manifest/debug/AndroidManifest.xml:10:17-124
+122                android:value="com.google.firebase.components.ComponentRegistrar" />
+122-->[:firebase_core] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/firebase_core/intermediates/merged_manifest/debug/AndroidManifest.xml:11:17-82
+123            <meta-data
+123-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:69:13-71:85
+124                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+124-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:70:17-109
+125                android:value="com.google.firebase.components.ComponentRegistrar" />
+125-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:71:17-82
+126            <meta-data
+126-->[com.google.firebase:firebase-firestore:25.1.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9dd650796c6cd24e56ade79bad2bd850/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:17:13-19:85
+127                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+127-->[com.google.firebase:firebase-firestore:25.1.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9dd650796c6cd24e56ade79bad2bd850/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:18:17-122
+128                android:value="com.google.firebase.components.ComponentRegistrar" />
+128-->[com.google.firebase:firebase-firestore:25.1.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9dd650796c6cd24e56ade79bad2bd850/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:19:17-82
+129            <meta-data
+129-->[com.google.firebase:firebase-firestore:25.1.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9dd650796c6cd24e56ade79bad2bd850/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:20:13-22:85
+130                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+130-->[com.google.firebase:firebase-firestore:25.1.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9dd650796c6cd24e56ade79bad2bd850/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:21:17-111
+131                android:value="com.google.firebase.components.ComponentRegistrar" />
+131-->[com.google.firebase:firebase-firestore:25.1.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9dd650796c6cd24e56ade79bad2bd850/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:22:17-82
+132            <meta-data
+132-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/928631deed4111805551ab36b1901177/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+133                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+133-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/928631deed4111805551ab36b1901177/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+134                android:value="com.google.firebase.components.ComponentRegistrar" />
+134-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/928631deed4111805551ab36b1901177/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+135            <meta-data
+135-->[com.google.firebase:firebase-common:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/777560dd36a194ac57bb75fe24e56902/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+136                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+136-->[com.google.firebase:firebase-common:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/777560dd36a194ac57bb75fe24e56902/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+137                android:value="com.google.firebase.components.ComponentRegistrar" />
+137-->[com.google.firebase:firebase-common:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/777560dd36a194ac57bb75fe24e56902/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+138        </service>
+139
+140        <provider
+140-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:9:9-17:20
+141            android:name="io.flutter.plugins.imagepicker.ImagePickerFileProvider"
+141-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-82
+142            android:authorities="com.example.sih_1.flutter.image_provider"
+142-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-74
+143            android:exported="false"
+143-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-37
+144            android:grantUriPermissions="true" >
+144-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:13:13-47
+145            <meta-data
+145-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:14:13-16:75
+146                android:name="android.support.FILE_PROVIDER_PATHS"
+146-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:15:17-67
+147                android:resource="@xml/flutter_image_picker_file_paths" />
+147-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:16:17-72
+148        </provider> <!-- Trigger Google Play services to install the backported photo picker module. -->
+149        <service
+149-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:19:9-31:19
+150            android:name="com.google.android.gms.metadata.ModuleDependencies"
+150-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:20:13-78
+151            android:enabled="false"
+151-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:21:13-36
+152            android:exported="false" >
+152-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:22:13-37
+153            <intent-filter>
+153-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:24:13-26:29
+154                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES" />
+154-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:25:17-94
+154-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:25:25-91
+155            </intent-filter>
+156
+157            <meta-data
+157-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:28:13-30:36
+158                android:name="photopicker_activity:0:required"
+158-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:29:17-63
+159                android:value="" />
+159-->[:image_picker_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:30:17-33
+160        </service>
+161        <service
+161-->[:geolocator_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/geolocator_android/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-12:56
+162            android:name="com.baseflow.geolocator.GeolocatorLocationService"
+162-->[:geolocator_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/geolocator_android/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-77
+163            android:enabled="true"
+163-->[:geolocator_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/geolocator_android/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-35
+164            android:exported="false"
+164-->[:geolocator_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/geolocator_android/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-37
+165            android:foregroundServiceType="location" />
+165-->[:geolocator_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/geolocator_android/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-53
+166        <service
+166-->[:location] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/location/intermediates/merged_manifest/debug/AndroidManifest.xml:11:9-15:56
+167            android:name="com.lyokone.location.FlutterLocationService"
+167-->[:location] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/location/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-71
+168            android:enabled="true"
+168-->[:location] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/location/intermediates/merged_manifest/debug/AndroidManifest.xml:13:13-35
+169            android:exported="false"
+169-->[:location] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/location/intermediates/merged_manifest/debug/AndroidManifest.xml:14:13-37
+170            android:foregroundServiceType="location" />
+170-->[:location] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/location/intermediates/merged_manifest/debug/AndroidManifest.xml:15:13-53
+171
+172        <activity
+172-->[:url_launcher_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/url_launcher_android/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-11:74
+173            android:name="io.flutter.plugins.urllauncher.WebViewActivity"
+173-->[:url_launcher_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/url_launcher_android/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-74
+174            android:exported="false"
+174-->[:url_launcher_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/url_launcher_android/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-37
+175            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+175-->[:url_launcher_android] /Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/build/url_launcher_android/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-71
+176        <activity
+176-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:29:9-46:20
+177            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+177-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:30:13-80
+178            android:excludeFromRecents="true"
+178-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:31:13-46
+179            android:exported="true"
+179-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:32:13-36
+180            android:launchMode="singleTask"
+180-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:33:13-44
+181            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+181-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:34:13-72
+182            <intent-filter>
+182-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:35:13-45:29
+183                <action android:name="android.intent.action.VIEW" />
+183-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:36:17-69
+183-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:36:25-66
+184
+185                <category android:name="android.intent.category.DEFAULT" />
+185-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:38:17-76
+185-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:38:27-73
+186                <category android:name="android.intent.category.BROWSABLE" />
+186-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:39:17-78
+186-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:39:27-75
+187
+188                <data
+188-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:68:13-50
+189                    android:host="firebase.auth"
+190                    android:path="/"
+191                    android:scheme="genericidp" />
+192            </intent-filter>
+193        </activity>
+194        <activity
+194-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:47:9-64:20
+195            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+195-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:48:13-79
+196            android:excludeFromRecents="true"
+196-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:49:13-46
+197            android:exported="true"
+197-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:50:13-36
+198            android:launchMode="singleTask"
+198-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:51:13-44
+199            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+199-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:52:13-72
+200            <intent-filter>
+200-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:53:13-63:29
+201                <action android:name="android.intent.action.VIEW" />
+201-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:36:17-69
+201-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:36:25-66
+202
+203                <category android:name="android.intent.category.DEFAULT" />
+203-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:38:17-76
+203-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:38:27-73
+204                <category android:name="android.intent.category.BROWSABLE" />
+204-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:39:17-78
+204-->[com.google.firebase:firebase-auth:23.1.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/2df11ab2e67ba20fec231312a9b82d6f/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:39:27-75
+205
+206                <data
+206-->/Users/senthilkumarsamiraj/Desktop/Flutter Project/MY PROJECTS/defenshe/android/app/src/main/AndroidManifest.xml:68:13-50
+207                    android:host="firebase.auth"
+208                    android:path="/"
+209                    android:scheme="recaptcha" />
+210            </intent-filter>
+211        </activity>
+212
+213        <provider
+213-->[com.google.firebase:firebase-common:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/777560dd36a194ac57bb75fe24e56902/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+214            android:name="com.google.firebase.provider.FirebaseInitProvider"
+214-->[com.google.firebase:firebase-common:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/777560dd36a194ac57bb75fe24e56902/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+215            android:authorities="com.example.sih_1.firebaseinitprovider"
+215-->[com.google.firebase:firebase-common:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/777560dd36a194ac57bb75fe24e56902/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+216            android:directBootAware="true"
+216-->[com.google.firebase:firebase-common:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/777560dd36a194ac57bb75fe24e56902/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+217            android:exported="false"
+217-->[com.google.firebase:firebase-common:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/777560dd36a194ac57bb75fe24e56902/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+218            android:initOrder="100" />
+218-->[com.google.firebase:firebase-common:21.0.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/777560dd36a194ac57bb75fe24e56902/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+219
+220        <service
+220-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+221            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+221-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+222            android:enabled="true"
+222-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+223            android:exported="false" >
+223-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+224            <meta-data
+224-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+225                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+225-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+226                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+226-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+227        </service>
+228
+229        <activity
+229-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+230            android:name="androidx.credentials.playservices.HiddenActivity"
+230-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+231            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+231-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+232            android:enabled="true"
+232-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+233            android:exported="false"
+233-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+234            android:fitsSystemWindows="true"
+234-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+235            android:theme="@style/Theme.Hidden" >
+235-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/95aef2b68356def7cb896284a7f9b4df/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+236        </activity> <!-- Needs to be explicitly declared on P+ -->
+237        <uses-library
+237-->[com.google.android.gms:play-services-maps:18.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/7ae974ee520fde6ce44972bb1769239b/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:39:9-41:40
+238            android:name="org.apache.http.legacy"
+238-->[com.google.android.gms:play-services-maps:18.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/7ae974ee520fde6ce44972bb1769239b/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:40:13-50
+239            android:required="false" />
+239-->[com.google.android.gms:play-services-maps:18.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/7ae974ee520fde6ce44972bb1769239b/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:41:13-37
+240
+241        <activity
+241-->[com.google.android.gms:play-services-auth:20.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9a694b53853702f60305eff34894c70f/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+242            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+242-->[com.google.android.gms:play-services-auth:20.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9a694b53853702f60305eff34894c70f/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+243            android:excludeFromRecents="true"
+243-->[com.google.android.gms:play-services-auth:20.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9a694b53853702f60305eff34894c70f/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+244            android:exported="false"
+244-->[com.google.android.gms:play-services-auth:20.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9a694b53853702f60305eff34894c70f/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+245            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+245-->[com.google.android.gms:play-services-auth:20.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9a694b53853702f60305eff34894c70f/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+246        <!--
+247            Service handling Google Sign-In user revocation. For apps that do not integrate with
+248            Google Sign-In, this service will never be started.
+249        -->
+250        <service
+250-->[com.google.android.gms:play-services-auth:20.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9a694b53853702f60305eff34894c70f/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+251            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+251-->[com.google.android.gms:play-services-auth:20.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9a694b53853702f60305eff34894c70f/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+252            android:exported="true"
+252-->[com.google.android.gms:play-services-auth:20.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9a694b53853702f60305eff34894c70f/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+253            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+253-->[com.google.android.gms:play-services-auth:20.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9a694b53853702f60305eff34894c70f/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+254            android:visibleToInstantApps="true" />
+254-->[com.google.android.gms:play-services-auth:20.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/9a694b53853702f60305eff34894c70f/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+255
+256        <activity
+256-->[com.google.android.gms:play-services-base:18.3.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/4d19a78a9eab2982bd3b584d9b147d42/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:20:9-22:45
+257            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+257-->[com.google.android.gms:play-services-base:18.3.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/4d19a78a9eab2982bd3b584d9b147d42/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:20:19-85
+258            android:exported="false"
+258-->[com.google.android.gms:play-services-base:18.3.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/4d19a78a9eab2982bd3b584d9b147d42/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:22:19-43
+259            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+259-->[com.google.android.gms:play-services-base:18.3.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/4d19a78a9eab2982bd3b584d9b147d42/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:21:19-78
+260
+261        <meta-data
+261-->[com.google.android.gms:play-services-basement:18.4.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/3e041ca0ee05b05313d9cf405c9e8c43/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+262            android:name="com.google.android.gms.version"
+262-->[com.google.android.gms:play-services-basement:18.4.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/3e041ca0ee05b05313d9cf405c9e8c43/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+263            android:value="@integer/google_play_services_version" />
+263-->[com.google.android.gms:play-services-basement:18.4.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/3e041ca0ee05b05313d9cf405c9e8c43/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+264
+265        <uses-library
+265-->[androidx.window:window:1.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/4340e67c468988c5a034e43f7ca14428/transformed/jetified-window-1.2.0/AndroidManifest.xml:23:9-25:40
+266            android:name="androidx.window.extensions"
+266-->[androidx.window:window:1.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/4340e67c468988c5a034e43f7ca14428/transformed/jetified-window-1.2.0/AndroidManifest.xml:24:13-54
+267            android:required="false" />
+267-->[androidx.window:window:1.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/4340e67c468988c5a034e43f7ca14428/transformed/jetified-window-1.2.0/AndroidManifest.xml:25:13-37
+268        <uses-library
+268-->[androidx.window:window:1.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/4340e67c468988c5a034e43f7ca14428/transformed/jetified-window-1.2.0/AndroidManifest.xml:26:9-28:40
+269            android:name="androidx.window.sidecar"
+269-->[androidx.window:window:1.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/4340e67c468988c5a034e43f7ca14428/transformed/jetified-window-1.2.0/AndroidManifest.xml:27:13-51
+270            android:required="false" />
+270-->[androidx.window:window:1.2.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/4340e67c468988c5a034e43f7ca14428/transformed/jetified-window-1.2.0/AndroidManifest.xml:28:13-37
+271
+272        <provider
+272-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/5266ac18d22a088b776708a5997ac497/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+273            android:name="androidx.startup.InitializationProvider"
+273-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/5266ac18d22a088b776708a5997ac497/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:25:13-67
+274            android:authorities="com.example.sih_1.androidx-startup"
+274-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/5266ac18d22a088b776708a5997ac497/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:26:13-68
+275            android:exported="false" >
+275-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/5266ac18d22a088b776708a5997ac497/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:27:13-37
+276            <meta-data
+276-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/5266ac18d22a088b776708a5997ac497/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+277                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+277-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/5266ac18d22a088b776708a5997ac497/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+278                android:value="androidx.startup" />
+278-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/5266ac18d22a088b776708a5997ac497/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+279            <meta-data
+279-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+280                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+280-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+281                android:value="androidx.startup" />
+281-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+282        </provider>
+283
+284        <receiver
+284-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+285            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+285-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+286            android:directBootAware="false"
+286-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+287            android:enabled="true"
+287-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+288            android:exported="true"
+288-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+289            android:permission="android.permission.DUMP" >
+289-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+290            <intent-filter>
+290-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+291                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+291-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+291-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+292            </intent-filter>
+293            <intent-filter>
+293-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+294                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+294-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+294-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+295            </intent-filter>
+296            <intent-filter>
+296-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+297                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+297-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+297-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+298            </intent-filter>
+299            <intent-filter>
+299-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+300                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+300-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+300-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/8189207274665602de45f6f9a08839d1/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+301            </intent-filter>
+302        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+303        <activity
+303-->[com.google.android.play:core-common:2.0.3] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/fa965a719ee3186ebe7775051deee190/transformed/jetified-core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+304            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+304-->[com.google.android.play:core-common:2.0.3] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/fa965a719ee3186ebe7775051deee190/transformed/jetified-core-common-2.0.3/AndroidManifest.xml:15:13-93
+305            android:exported="false"
+305-->[com.google.android.play:core-common:2.0.3] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/fa965a719ee3186ebe7775051deee190/transformed/jetified-core-common-2.0.3/AndroidManifest.xml:16:13-37
+306            android:stateNotNeeded="true"
+306-->[com.google.android.play:core-common:2.0.3] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/fa965a719ee3186ebe7775051deee190/transformed/jetified-core-common-2.0.3/AndroidManifest.xml:17:13-42
+307            android:theme="@style/Theme.PlayCore.Transparent" />
+307-->[com.google.android.play:core-common:2.0.3] /Users/senthilkumarsamiraj/.gradle/caches/transforms-3/fa965a719ee3186ebe7775051deee190/transformed/jetified-core-common-2.0.3/AndroidManifest.xml:18:13-62
+308    </application>
+309
+310</manifest>

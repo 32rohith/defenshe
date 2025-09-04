@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "978128540132",
+    "project_id": "women-dca20",
+    "storage_bucket": "women-dca20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978128540132:android:beb85b80a077365f5bf7f1",
+        "android_client_info": {
+          "package_name": "com.example.sih_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrp0m408P1O05OJ-uQK1KfxKeROyyGvRs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
